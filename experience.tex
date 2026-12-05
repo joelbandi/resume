@@ -4,12 +4,12 @@
     \descript{Senior $\rightarrow$ Staff Software Engineer}
     \location{Sep 2022 - Present | Santa Barbara / San Luis Obispo, CA}
     \begin{tightemize}
-      \item Tech lead for the ClickHouse-based observability platform powering Twilio Console and CDP Analytics, ingesting and querying 50M+ customer telemetry events/day (events, logs, metrics) on self-hosted, sharded, replicated clusters on Kubernetes.
-      \item Authored the design and led the migration from a single-cluster, multi-domain to a multi-cluster, single-domain ClickHouse architecture, cutting cloud COGS by 24\% and average query latency by 29\%.
-      \item Redesigned and rebuilt the v2 ingestion pipeline, halving memory usage, adding deduplication, and making query results deterministic.
-      \item Architecting an event-streams firehose into a query-optimized data warehouse, with a shared schema catalog serving 15+ producer and consumer teams.
-      \item Drove AI-assisted development (Claude Code) across 15--50 engineers by building shared skills, agents, and commands; accelerated delivery and fully automated team runbooks.
-      \item Wrote cross-team design docs and RFCs, led incident response and reliability improvements, and interviewed for engineering hiring loops.
+      \item Tech lead for the ClickHouse-based telemetry platform (events, logs, metrics) behind Twilio Console and CDP Analytics, ingesting and serving queries over 50M+ customer events/day on self-hosted, sharded, replicated clusters on Kubernetes; owned its performance, reliability, and cost.
+      \item Authored the design and led the migration from a shared multi-domain cluster to isolated single-domain clusters, weighing isolation, latency, cost, and operational complexity; cut cloud COGS by 24\% and average query latency by 29\%.
+      \item Redesigned and rebuilt the v2 high-throughput ingestion pipeline, halving memory usage, adding deduplication, and making query results deterministic and reproducible.
+      \item Architecting an event-streams firehose into a query-optimized data warehouse, with a shared schema catalog acting as the data contract between 15+ producer and consumer teams.
+      \item Built and drove adoption of shared agentic tooling for Claude Code (skills, subagents, commands) across 15--50 engineers, turning manual team runbooks into fully automated agent workflows and accelerating delivery.
+      \item Wrote cross-team design docs and RFCs on architectural tradeoffs; led on-call incident response and production reliability improvements; interviewed for engineering hiring loops.
     \end{tightemize}
     \sectionsep
 
@@ -27,9 +27,9 @@
     \descript{Software Engineer I and II}
     \location{Jul 2017 - Nov 2021 | Santa Barbara, CA}
     \begin{tightemize}
-      \item Co-created a data vendor fallback pattern for tenant screening that auto-switches to the next available vendor on outage, reducing vendor-outage incidents to effectively zero.
+      \item Co-designed multi-provider failover for tenant-screening data vendors, automatically routing requests to the next available provider during outages; reduced vendor-outage incidents to effectively zero.
       \item Co-created an internal tool for public record analysts to manage screening-report inquiries, cutting customer turnaround from 3 days to 1 hour.
-      \item Led third-party integrations and compliance deliverables under deadlines; created open-source Ruby gems and a CircleCI plugin flagging code incompatible with the next Rails version.
+      \item Led third-party API integrations and compliance deliverables under deadlines; created open-source Ruby gems and a CircleCI plugin flagging code incompatible with the next Rails version.
       \item Mentored summer interns and onboarded new hires.
     \end{tightemize} 
     \sectionsep
