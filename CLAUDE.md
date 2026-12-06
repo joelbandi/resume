@@ -80,7 +80,7 @@ This runs `xelatex resume.tex` inside the Docker container and outputs `resume.p
 ```latex
 \runsubsection{Company Name}
 \descript{| Job Title}
-\location{Start – End | City, State}
+\location{Start – End}
 \begin{tightemize}
     \item Achievement or responsibility
 \end{tightemize}
