@@ -4,11 +4,11 @@
     \descript{Senior $\rightarrow$ Staff Software Engineer}
     \location{Sep 2022 - Present}
     \begin{tightemize}
-      \item Tech lead for the ClickHouse-based telemetry platform (events, logs, metrics) behind Twilio Console and CDP Analytics, ingesting and serving queries over 50M+ customer events/day on self-hosted, sharded, replicated clusters on Kubernetes; owned its performance, reliability, and cost.
+      \item Tech lead for the ClickHouse-based telemetry platform (events, logs, metrics) behind Twilio Console and CDP Analytics, serving 50M+ customer events/day on self-hosted, sharded, replicated Kubernetes clusters.
       \item Authored the design and led the migration from a shared multi-domain cluster to isolated single-domain clusters, weighing isolation, latency, cost, and operational complexity; cut cloud COGS by 24\% and average query latency by 29\%.
       \item Redesigned and rebuilt the v2 high-throughput ingestion pipeline, halving memory usage, adding deduplication, and making query results deterministic and reproducible.
       \item Architecting an event-streams firehose into a query-optimized data warehouse, with a shared schema catalog acting as the data contract between 15+ producer and consumer teams.
-      \item Built and drove adoption of shared agentic tooling for Claude Code (skills, subagents, commands) across 15--50 engineers, turning manual team runbooks into fully automated agent workflows and accelerating delivery.
+      \item Built runbook-automation tooling and shared agentic workflows on Claude Code (skills, subagents, commands) adopted by 15--50 engineers, converting manual operational runbooks into automated, agent-driven procedures.
       \item Wrote cross-team design docs and RFCs on architectural tradeoffs; led on-call incident response and production reliability improvements; interviewed for engineering hiring loops.
     \end{tightemize}
     \sectionsep
@@ -19,7 +19,6 @@
     \begin{tightemize}
       \item Led two teams simultaneously - web platform and maintenance of value-added services.
       \item Broke down the React SPA's global state management to use smaller domain-driven stores, reducing unwanted re-renders and improving performance by 200\%.
-      \item Skills used: Rails, React, Node, and other database and deployment technologies.
     \end{tightemize} 
     \sectionsep
 
@@ -30,6 +29,16 @@
       \item Co-designed multi-provider failover for tenant-screening data vendors, automatically routing requests to the next available provider during outages; reduced vendor-outage incidents to effectively zero.
       \item Co-created an internal tool for public record analysts to manage screening-report inquiries, cutting customer turnaround from 3 days to 1 hour.
       \item Led third-party API integrations and compliance deliverables under deadlines; created open-source Ruby gems and a CircleCI plugin flagging code incompatible with the next Rails version.
-      \item Mentored summer interns and onboarded new hires.
     \end{tightemize} 
+    \sectionsep
+
+\section{Projects}
+	\runsubsection{Agentic Ops Assistant \& LLM Gateway}
+    \descript{| Independent Project}
+    \location{2026 | Go, Python, Ollama, ClickHouse}
+    \begin{tightemize}
+      \item Built an end-to-end agentic app for log investigation and incident triage: a tool-calling agent loop over telemetry data, served through a self-built Go LLM gateway.
+      \item Gateway fronts Anthropic, OpenAI, and locally hosted open-weight models (Qwen via Ollama), with model routing, provider fallback and circuit breaking, streaming, and token-aware rate limiting.
+      \item Built eval pipelines (golden datasets, LLM-as-judge) scoring models and routes on quality, latency, and cost; traced agent runs end to end (TTFT, tokens/sec, cost) and benchmarked quantized local models.
+    \end{tightemize}
     \sectionsep
