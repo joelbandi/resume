@@ -1,15 +1,16 @@
 \section{Experience}
 
 	\runsubsection{Twilio, Incorporated}
-    \descript{Senior $\rightarrow$ Staff Software Engineer}
+    \descript{Senior $\rightarrow$ Staff Software Engineer (AI Native)}
     \location{Sep 2022 - Present}
     \begin{tightemize}
-      \item Tech lead for the ClickHouse-based telemetry platform (events, logs, metrics) behind Twilio Console and CDP Analytics, ingesting and serving queries over 50M+ customer events/day on self-hosted, sharded, replicated clusters on Kubernetes; owned its performance, reliability, and cost.
-      \item Authored the design and led the migration from a shared multi-domain cluster to isolated single-domain clusters, weighing isolation, latency, cost, and operational complexity; cut cloud COGS by 24\% and average query latency by 29\%.
-      \item Redesigned and rebuilt the v2 high-throughput ingestion pipeline, halving memory usage, adding deduplication, and making query results deterministic and reproducible.
-      \item Architecting an event-streams firehose into a query-optimized data warehouse, with a shared schema catalog acting as the data contract between 15+ producer and consumer teams.
-      \item Built and drove adoption of shared agentic tooling for Claude Code (skills, subagents, commands) across 15--50 engineers, turning manual team runbooks into fully automated agent workflows and accelerating delivery.
-      \item Wrote cross-team design docs and RFCs on architectural tradeoffs; led on-call incident response and production reliability improvements; interviewed for engineering hiring loops.
+      \item Tech lead for the ClickHouse telemetry platform behind Twilio Console and CDP Analytics: 50M+ events/day on self-hosted, sharded clusters on Kubernetes.
+      \item Led the split from a shared cluster to isolated per-domain clusters, cutting cloud COGS by 24\% and query latency by 29\%.
+      \item Rebuilt the ingestion pipeline, halving query memory usage and adding deduplication for deterministic results.
+      \item Co-led the LLM gateway for Customer Memory: Bedrock $\rightarrow$ Azure model fallback chains with no direct-vendor paths for HIPAA accounts, sharply reducing failed LLM calls.
+      \item Defined burn-rate SLOs for the memory pipeline and recall API, and built LLM-judge eval gates that block prod deploys on quality regressions.
+      \item Tuned hybrid recall (BM25 + Cohere v4 embeddings on OpenSearch), improving answer accuracy.
+      \item Built shared Claude Code tooling for 15--50 engineers: MCP-backed triage skills, CLAUDE.md and path-scoped rules, and subagent workflows that replaced manual runbooks.
     \end{tightemize}
     \sectionsep
 
