@@ -4,13 +4,13 @@
     \descript{Senior $\rightarrow$ Staff Software Engineer (AI Native)}
     \location{Sep 2022 - Present}
     \begin{tightemize}
-      \item Tech lead for the ClickHouse telemetry platform behind Twilio Console and CDP Analytics: 50M+ events/day on self-hosted, sharded clusters on Kubernetes.
-      \item Led the split from a shared cluster to isolated per-domain clusters, cutting cloud COGS by 24\% and query latency by 29\%.
-      \item Rebuilt the ingestion pipeline, halving query memory usage and adding deduplication for deterministic results.
-      \item Co-led the LLM gateway for Customer Memory: Bedrock $\rightarrow$ Azure model fallback chains with no direct-vendor paths for HIPAA accounts, sharply reducing failed LLM calls.
-      \item Defined burn-rate SLOs for the memory pipeline and recall API, and built LLM-judge eval gates that block prod deploys on quality regressions.
-      \item Tuned hybrid recall (BM25 + Cohere v4 embeddings on OpenSearch), improving answer accuracy.
-      \item Built shared Claude Code tooling for 15--50 engineers: MCP-backed triage skills, CLAUDE.md and path-scoped rules, and subagent workflows that replaced manual runbooks.
+      \item Tech lead for the ClickHouse telemetry platform behind Twilio Console and CDP Analytics. It handles 50M+ events a day on sharded clusters that the team runs on Kubernetes.
+      \item Led the move from one shared cluster to a separate cluster per domain. Cloud COGS fell 24\% and query latency fell 29\%.
+      \item Rebuilt the ingestion pipeline. Queries use half the memory, and deduplication makes their results deterministic.
+      \item Built the LLM gateway for Customer Memory on LiteLLM. Failed Bedrock calls fall back to Azure models, and HIPAA accounts never go direct to a model vendor. Far fewer LLM calls fail as a result.
+      \item Set SLOs for the memory pipeline and recall API. Built evals, graded by an LLM, that block a prod deploy when quality regresses.
+      \item Tuned hybrid recall (BM25 + Cohere v4 embeddings on OpenSearch), which made answers 25\% more accurate on the LoCoMo benchmark.
+      \item Built a Claude Code skill that automates runbook plays. When a Grafana alert fires, a Slack automation triggers the skill, which uses the platform team's MCP servers to try to find the root cause.
     \end{tightemize}
     \sectionsep
 
@@ -18,9 +18,9 @@
     \descript{Software Engineer III, Engineering Tech Lead}
     \location{Nov 2021 - Sep 2022}
     \begin{tightemize}
-      \item Led two teams simultaneously - web platform and maintenance of value-added services.
-      \item Broke down the React SPA's global state management to use smaller domain-driven stores, reducing unwanted re-renders and improving performance by 200\%.
-      \item Skills used: Rails, React, Node, and other database and deployment technologies.
+      \item Led two teams at the same time: web platform, and maintenance of value added services.
+      \item Split the React SPA's global state into smaller stores by domain, which cut unwanted rendering and improved performance by 200\%.
+      \item Worked in Rails, React, and Node.
     \end{tightemize} 
     \sectionsep
 
@@ -28,9 +28,10 @@
     \descript{Software Engineer I and II}
     \location{Jul 2017 - Nov 2021}
     \begin{tightemize}
-      \item Co-designed multi-provider failover for tenant-screening data vendors, automatically routing requests to the next available provider during outages; reduced vendor-outage incidents to effectively zero.
-      \item Co-created an internal tool for public record analysts to manage screening-report inquiries, cutting customer turnaround from 3 days to 1 hour.
-      \item Led third-party API integrations and compliance deliverables under deadlines; created open-source Ruby gems and a CircleCI plugin flagging code incompatible with the next Rails version.
+      \item Co-designed failover between vendors of tenant screening data. When one goes down, requests move to the next available provider. Incidents from vendor outages dropped to effectively zero.
+      \item Co-created an internal tool that public record analysts use to manage inquiries about screening reports. Customer turnaround went from 3 days to 1 hour.
+      \item Led vendor API integrations and compliance work under deadlines.
+      \item Created open source Ruby gems and a CircleCI plugin that flags code incompatible with the next Rails version.
       \item Mentored summer interns and onboarded new hires.
     \end{tightemize} 
     \sectionsep
