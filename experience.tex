@@ -9,8 +9,8 @@
       \item Rebuilt the ingestion pipeline. Queries use half the memory, and deduplication makes their results deterministic.
       \item Co-led the LLM gateway for Customer Memory. Failed Bedrock calls fall back to Azure models, and HIPAA accounts never go direct to a model vendor. Far fewer LLM calls fail as a result.
       \item Set burn-rate SLOs for the memory pipeline and recall API, and built LLM-judge evals that block a prod deploy when quality regresses.
-      \item Tuned hybrid recall (BM25 + Cohere v4 embeddings on OpenSearch), which made answers more accurate.
-      \item Built shared Claude Code tooling for 15--50 engineers: triage skills backed by MCP, CLAUDE.md and path-scoped rules, and subagent workflows that replaced manual runbooks.
+      \item Tuned hybrid recall (BM25 + Cohere v4 embeddings on OpenSearch), which made answers 25\% more accurate on the LoCoMo benchmark.
+      \item Built a shared Claude Code harness for 15--50 engineers: CLAUDE.md and path-scoped rules, and runbook automation packaged as skills.
     \end{tightemize}
     \sectionsep
 
